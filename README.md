@@ -164,7 +164,7 @@ I don't just learn technologies — I build with them. From deploying full-stack
 
 <div align="center">
 
-![SQL](https://img.shields.io/badge/Advanced_SQL-📚_Learning-4479A1?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-📚_Learning-4479A1?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-📚_Learning-F7931E?style=flat-square)
 ![Data Visualization](https://img.shields.io/badge/Data_Visualization-📚_Improving-3F4F75?style=flat-square)
 
